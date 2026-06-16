@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agrinho - Agricultura Sustentável</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#f5f7f2;
+    color:#333;
+}
+
+header{
+    height:90vh;
+    background:url("https://images.unsplash.com/photo-1500937386664-56d1dfef3854?w=1600") center/cover;
+    position:relative;
+}
+
+.overlay{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.45);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.overlay h1{
+    font-size:4rem;
+}
+
+.overlay p{
+    font-size:1.4rem;
+    margin-top:15px;
+}
+
+section{
+    padding:60px 10%;
+}
+
+h2{
+    color:#2e7d32;
+    margin-bottom:20px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card h3{
+    color:#2e7d32;
+    margin-bottom:10px;
+}
+
+.quiz{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.pergunta{
+    margin-bottom:25px;
+}
+
+button{
+    background:#2e7d32;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1b5e20;
+}
+
+#resultado{
+    margin-top:20px;
+    font-size:22px;
+    font-weight:bold;
+    color:#2e7d32;
+}
+
+footer{
+    background:#2e7d32;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="overlay">
+<div>
+<h1>🌱 Agricultura Sustentável</h1>
+<p>Produzir alimentos preservando o meio ambiente para as futuras gerações.</p>
+</div>
+</div>
+</header>
+
+<section>
+<h2>O que é Agricultura Sustentável?</h2>
+
+<p>
+A agricultura sustentável busca aumentar a produção de alimentos
+sem causar danos ao meio ambiente. Ela utiliza técnicas que
+preservam o solo, economizam água e reduzem a poluição.
+</p>
+</section>
+
+<section>
+
+<h2>Práticas Sustentáveis</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>💧 Economia de Água</h3>
+<p>
+Uso de irrigação eficiente para evitar desperdícios.
+</p>
+</div>
+
+<div class="card">
+<h3>🌳 Preservação Ambiental</h3>
+<p>
+Proteção de nascentes, matas ciliares e biodiversidade.
+</p>
+</div>
+
+<div class="card">
+<h3>🚜 Tecnologia no Campo</h3>
+<p>
+Uso de drones, sensores e monitoramento inteligente.
+</p>
+</div>
+
+<div class="card">
+<h3>♻️ Reciclagem</h3>
+<p>
+Aproveitamento correto de resíduos agrícolas.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Benefícios</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🌍 Menor Impacto Ambiental</h3>
+<p>
+Redução da degradação dos recursos naturais.
+</p>
+</div>
+
+<div class="card">
+<h3>🍎 Alimentos de Qualidade</h3>
+<p>
+Produção mais saudável e segura.
+</p>
+</div>
+
+<div class="card">
+<h3>👨‍🌾 Valorização do Produtor</h3>
+<p>
+Maior sustentabilidade econômica para agricultores.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Quiz da Agricultura Sustentável</h2>
+
+<div class="quiz">
+
+<div class="pergunta">
+<p>1. Qual prática ajuda a economizar água?</p>
+
+<input type="radio" name="q1" value="1"> Irrigação eficiente<br>
+<input type="radio" name="q1" value="0"> Desperdício de água<br>
+<input type="radio" name="q1" value="0"> Queimadas
+</div>
+
+<div class="pergunta">
+<p>2. O que deve ser preservado?</p>
+
+<input type="radio" name="q2" value="1"> Nascentes e florestas<br>
+<input type="radio" name="q2" value="0"> Apenas estradas<br>
+<input type="radio" name="q2" value="0"> Lixões
+</div>
+
+<div class="pergunta">
+<p>3. O uso de drones pode ajudar na agricultura?</p>
+
+<input type="radio" name="q3" value="1"> Sim<br>
+<input type="radio" name="q3" value="0"> Não
+</div>
+
+<div class="pergunta">
+<p>4. Agricultura sustentável protege:</p>
+
+<input type="radio" name="q4" value="1"> Solo e água<br>
+<input type="radio" name="q4" value="0"> Apenas máquinas
+</div>
+
+<button onclick="corrigirQuiz()">Ver Resultado</button>
+
+<div id="resultado"></div>
+
+</div>
+
+</section>
+
+<footer>
+🌱 Projeto Agrinho - Agricultura Sustentável
+</footer>
+
+<script>
+function corrigirQuiz(){
+
+let pontos = 0;
+
+document.querySelectorAll('input[type="radio"]:checked')
+.forEach(item=>{
+    pontos += Number(item.value);
+});
+
+document.getElementById("resultado").innerHTML =
+"Você acertou " + pontos + " de 4 questões! 🎉";
+}
+</script>
+
+</body>
+</html>
